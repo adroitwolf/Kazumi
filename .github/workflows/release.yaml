@@ -553,7 +553,9 @@
           - name: List files in macos_outputs directory
             run: ls -l macos_outputs   
           - name: Copy macos build file to root
-            run: cp macos_outputs/* Kazumi_macos_${{ env.tag }}.dmg   
+            run: |
+              cp macos_outputs/* Kazumi_macos_${{ env.tag }}.dmg
+              cp macos_outputs/* Kazumi_macos_latest.dmg
             
           - name: Download linux amd64 build file
             uses: actions/download-artifact@v4

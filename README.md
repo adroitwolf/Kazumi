@@ -100,6 +100,20 @@
 [yay/paru] -S kazumi-bin # 二进制包
 ```
 
+### macOS
+
+可以使用 [Homebrew](https://brew.sh/) 安装：
+
+```bash
+brew install --cask https://raw.githubusercontent.com/Predidit/Kazumi/main/Casks/kazumi.rb
+```
+
+升级到最新版本：
+
+```bash
+brew upgrade --cask kazumi
+```
+
 ## 贡献
 
 欢迎向我们的 [规则仓库](https://github.com/Predidit/KazumiRules) 提交您的自定义规则。您可以自由选择是否在规则中留下您的ID。详细的规则编写教程可以参考 [规则开发文档](https://kazumi.app/docs/rules/develop-rules)
