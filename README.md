@@ -105,13 +105,14 @@
 可以使用 [Homebrew](https://brew.sh/) 安装：
 
 ```bash
-brew install --cask https://raw.githubusercontent.com/Predidit/Kazumi/main/Casks/kazumi.rb
+brew tap adroitwolf/Kazumi https://github.com/adroitwolf/Kazumi
+brew install --cask adroitwolf/Kazumi/kazumi
 ```
 
 升级到最新版本：
 
 ```bash
-brew upgrade --cask kazumi
+brew upgrade --cask adroitwolf/Kazumi/kazumi
 ```
 
 ## 贡献
